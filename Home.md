@@ -6,7 +6,15 @@ Welcome to the linux-big-data-experiments wiki!
 https://wiki.archlinux.org/index.php/Kernel/Traditional_compilation
 
 ## Memory
+https://en.wikipedia.org/wiki/Page_%28computer_memory%29
+
 https://stackoverflow.com/questions/27246362/changing-memory-page-size
+
+Linux has a fixed size of memory pages which is set to 4KB. Since this leads to a huge number of page entries to be managed by the MMU, Linux (RH) also supports transparent huge pages. This feature has to be enabled while booting and allows page sizes of 2Mb and 2GB. Be aware that the kernel is doing some kind of defragmentation which degrades performance. This can be switched off by writing 'never' to /sys/kernel/mm/transparent_hugepage/defrag.
+Source: https://stackoverflow.com/questions/35720775/variable-page-size-in-linux
+
+### Hugepages
+https://wiki.debian.org/Hugepages
 
 ## Profiling
 http://www.brendangregg.com/perf.html
