@@ -16,6 +16,8 @@ Source: https://stackoverflow.com/questions/35720775/variable-page-size-in-linux
 ### Hugepages
 https://wiki.debian.org/Hugepages
 
+https://blog.linuxplumbersconf.org/2011/ocw/sessions/699
+
 ## Profiling
 http://www.brendangregg.com/perf.html
 
