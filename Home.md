@@ -20,6 +20,8 @@ https://blog.linuxplumbersconf.org/2011/ocw/sessions/699
 
 https://d3s.mff.cuni.cz/legacy/teaching/advanced_operating_systems/slides/10_huge_pages.pdf
 
+https://access.redhat.com/solutions/320303
+
 ## Profiling
 http://www.brendangregg.com/perf.html
 
