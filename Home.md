@@ -22,6 +22,8 @@ https://d3s.mff.cuni.cz/legacy/teaching/advanced_operating_systems/slides/10_hug
 
 https://access.redhat.com/solutions/320303
 
+https://www.kernel.org/doc/Documentation/vm/transhuge.txt
+
 ## Profiling
 http://www.brendangregg.com/perf.html
 
