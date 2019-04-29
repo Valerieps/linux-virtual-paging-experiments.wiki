@@ -24,6 +24,8 @@ https://access.redhat.com/solutions/320303
 
 https://www.kernel.org/doc/Documentation/vm/transhuge.txt
 
+https://shipilev.net/jvm/anatomy-quarks/2-transparent-huge-pages/
+
 ## Profiling
 http://www.brendangregg.com/perf.html
 
