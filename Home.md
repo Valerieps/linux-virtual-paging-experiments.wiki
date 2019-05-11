@@ -31,3 +31,8 @@ http://www.brendangregg.com/perf.html
 
 ## Paging with dynamic memory capacity
 https://arxiv.org/abs/1304.6007
+
+## Measuring Impact
+https://alexandrnikitin.github.io/blog/transparent-hugepages-measuring-the-performance-impact/
+
+https://www.percona.com/blog/2019/03/06/settling-the-myth-of-transparent-hugepages-for-databases/
